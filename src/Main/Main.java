@@ -1,11 +1,13 @@
 package Main;
 import Adapter.*;
 import Decorator.*;
+import Facade.*;
 public class Main {
     public static void main(String[] args) {
         System.out.println("=========TEST=========");
         demoAdapter();
         demoDecorator();
+        demoFacade();
     }
 
     private static void demoAdapter(){
@@ -24,5 +26,11 @@ public class Main {
         notifier = new TgDecorator(notifier);
 
         notifier.send("ваш заказ готов");
+    }
+
+    private static void demoFacade(){
+        System.out.println("\n===Facade===");
+        OrderFacade orderFacade = new OrderFacade();
+        orderFacade.createOrder();
     }
 }
