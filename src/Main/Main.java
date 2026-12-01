@@ -3,7 +3,7 @@ import Adapter.*;
 import Composite.*;
 import Decorator.*;
 import Facade.*;
-
+import Proxy.*;
 public class Main {
     public static void main(String[] args) {
         System.out.println("=========TEST=========");
@@ -11,6 +11,7 @@ public class Main {
         demoDecorator();
         demoFacade();
         demoComposite();
+        demoProxy();
     }
 
     private static void demoAdapter(){
@@ -54,4 +55,10 @@ public class Main {
         System.out.println(anapa2010.getSize());
     }
         
+    private static void demoProxy(){
+        System.out.println("\n===Proxy===");
+        Image image = new ImgaeProxy("test.jpg");
+        
+        image.Display();
+    }
 }
