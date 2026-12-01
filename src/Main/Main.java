@@ -1,13 +1,16 @@
 package Main;
 import Adapter.*;
+import Composite.*;
 import Decorator.*;
 import Facade.*;
+
 public class Main {
     public static void main(String[] args) {
         System.out.println("=========TEST=========");
         demoAdapter();
         demoDecorator();
         demoFacade();
+        demoComposite();
     }
 
     private static void demoAdapter(){
@@ -33,4 +36,22 @@ public class Main {
         OrderFacade orderFacade = new OrderFacade();
         orderFacade.createOrder();
     }
+
+    private static void demoComposite(){
+        System.out.println("\n===Composite===");
+
+        File file1 = new File("file1.txt", 10);
+        File file2 = new File("file2.txt", 20);
+
+
+        Folder anapa2010 = new Folder("Anapa2010");
+        Folder secretvideo = new Folder("серетное видео");
+
+        anapa2010.add(file1);
+        anapa2010.add(secretvideo);
+        secretvideo.add(file2);
+        
+        System.out.println(anapa2010.getSize());
+    }
+        
 }
