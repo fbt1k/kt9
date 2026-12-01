@@ -1,8 +1,8 @@
 package Main;
 import Adapter.*;
+import Composite.*;
 import Decorator.*;
 import Facade.*;
-import Composite.*;
 
 public class Main {
     public static void main(String[] args) {
